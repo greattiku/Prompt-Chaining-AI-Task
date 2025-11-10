@@ -135,7 +135,7 @@ class CustomerSupportChain:
 
         return intermediate_outputs
 
-# --- Example Usage ---
+# ---  Usage ---
 if __name__ == "__main__":
     
     # Instantiate the chain
@@ -147,7 +147,7 @@ if __name__ == "__main__":
 
     print(f"--- Initializing Prompt Chain with Model: {MODEL_NAME} ---")
     
-    # Example Query 1: Account Access
+
     # Accept user input directly from terminal
     customer_query = input("Enter your customer query: ")
 
